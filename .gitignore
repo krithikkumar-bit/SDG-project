@@ -1,0 +1,9 @@
+.venv/
+.mplconfig/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pdf_preview/
+data/fao_food_security_raw.zip
+data/fao_fs_full_raw.csv
+*.tmp.pdf
